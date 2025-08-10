@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marketing al Rescate: Sitio Web</title>
+    <!-- Incluye la fuente Inter para un aspecto moderno -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+    <!-- Incluye Tailwind CSS desde el CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Incluye Font Awesome para los íconos de redes sociales -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        /* Estilos personalizados para el desplazamiento suave de la navegación */
+        .nav-link {
+            transition: color 0.3s, background-color 0.3s;
+        }
+        .nav-link:hover {
+            color: #ffffff;
+            background-color: #4a5568;
+        }
+        /* Estilos para el efecto hover en las tarjetas de la galería */
+        .gallery-card:hover .gallery-overlay {
+            opacity: 1;
+        }
+    </style>
+</head>
+<body class="bg-gray-900 text-gray-200">
+
+    <!-- Barra de navegación fija -->
+    <nav class="sticky top-0 z-50 bg-gray-900 bg-opacity-90 backdrop-blur-md shadow-lg">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <!-- Logo de la empresa -->
+            <!-- Por favor, renombra tu archivo de logo a 'logo.png' y asegúrate de que el tamaño sea pequeño. -->
+            <a href="#" class="text-2xl font-bold text-white">
+                <img src="logo.png" alt="Logo de Marketing al Rescate" class="h-16 w-auto object-contain">
+            </a>
+            <div class="flex space-x-6">
+                <a href="#inicio" class="nav-link text-gray-300 hover:text-white px-3 py-2 rounded-md font-medium">Inicio</a>
+                <a href="#acerca-de" class="nav-link text-gray-300 hover:text-white px-3 py-2 rounded-md font-medium">Acerca de</a>
+                <a href="#servicios" class="nav-link text-gray-300 hover:text-white px-3 py-2 rounded-md font-medium">Servicios</a>
+                <a href="#novedades" class="nav-link text-gray-300 hover:text-white px-3 py-2 rounded-md font-medium">Novedades</a>
+                <a href="#portafolio" class="nav-link text-gray-300 hover:text-white px-3 py-2 rounded-md font-medium">Portafolio</a>
+                <a href="#galeria" class="nav-link text-gray-300 hover:text-white px-3 py-2 rounded-md font-medium">Galería</a>
+                <a href="#comunidad" class="nav-link text-gray-300 hover:text-white px-3 py-2 rounded-md font-medium">Comunidad</a>
+                <a href="#contacto" class="nav-link text-gray-300 hover:text-white px-3 py-2 rounded-md font-medium">Contacto</a>
+                <a href="#agradecimiento" class="nav-link text-gray-300 hover:text-white px-3 py-2 rounded-md font-medium">Agradecimiento</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Sección de Inicio -->
+    <section id="inicio" class="min-h-screen flex items-center justify-center text-center p-8 bg-gray-800">
+        <div class="max-w-4xl mx-auto">
+            <h1 class="text-6xl md:text-8xl font-bold text-white mb-6 animate-pulse">Marketing al Rescate</h1>
+            <p class="text-2xl md:text-3xl font-light text-gray-400 mb-8">¡Ponemos tu negocio a salvo!</p>
+            <a href="#servicios" class="bg-indigo-600 hover:bg-indigo-700 text-white font-bold py-3 px-8 rounded-full shadow-lg transition-transform transform hover:scale-105">Ver Servicios</a>
+        </div>
+    </section>
+
+    <!-- Sección Acerca de -->
+    <section id="acerca-de" class="py-20 md:py-32 p-8 bg-gray-900">
+        <div class="container mx-auto max-w-5xl">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="relative">
+                    <!-- Asegúrate de que el archivo 'capitan-williams-tabata.jpg' esté en la misma carpeta. -->
+                    <img src="capitan-williams-tabata.jpg" alt="" class="rounded-xl shadow-2xl transform transition-transform hover:scale-105">
+                </div>
+                <div>
+                    <h2 class="text-4xl md:text-5xl font-extrabold text-white mb-6">Tu aliado de confianza</h2>
+                    <p class="text-lg md:text-xl text-gray-400 mb-4">
+                        Con la disciplina y el compromiso de un Capitán de Bomberos con 34 años de servicio, transformamos la presencia online de tu negocio. Somos tu aliado de confianza para el crecimiento digital en el Estado Bolívar.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Servicios -->
+    <section id="servicios" class="py-20 md:py-32 p-8 bg-gray-800">
+        <div class="container mx-auto max-w-5xl text-center">
+            <h2 class="text-4xl md:text-5xl font-extrabold text-white mb-12">Nuestros Servicios</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-10">
+                <!-- Tarjeta de servicio 1: Inspecciones -->
+                <div class="bg-gray-700 p-8 rounded-xl shadow-xl transition-all transform hover:-translate-y-2 hover:shadow-2xl">
+                    <h3 class="text-2xl font-bold text-white mb-4">Inspecciones</h3>
+                    <ul class="text-gray-400 text-left list-disc list-inside">
+                        <li>Locales Comerciales</li>
+                        <li>Normativas de Seguridad COV</li>
+                        <li>Extintores (Mantenimiento, Recarga y Etiquetas)</li>
+                        <li>Plan de Emergencia</li>
+                    </ul>
+                </div>
+                <!-- Tarjeta de servicio 2: Asesorías -->
+                <div class="bg-gray-700 p-8 rounded-xl shadow-xl transition-all transform hover:-translate-y-2 hover:shadow-2xl">
+                    <h3 class="text-2xl font-bold text-white mb-4">Asesorías</h3>
+                    <ul class="text-gray-400 text-left list-disc list-inside">
+                        <li>Publicidad y Redes Sociales</li>
+                        <li>Seguridad Empresarial</li>
+                        <li>Cultura Preventiva</li>
+                        <li>Charlas y Formación</li>
+                    </ul>
+                </div>
+                <!-- Tarjeta de servicio 3: Publicidad y Redes Sociales -->
+                <div class="bg-gray-700 p-8 rounded-xl shadow-xl transition-all transform hover:-translate-y-2 hover:shadow-2xl">
+                    <h3 class="text-2xl font-bold text-white mb-4">Publicidad Digital y Paquetes</h3>
+                    <ul class="text-gray-400 text-left list-disc list-inside">
+                        <li>Campañas en Línea</li>
+                        <li>Material Gráfico</li>
+                        <li>Monitoreo Básico</li>
+                        <li>Paquetes Especiales (múltiples servicios según necesidades)</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Novedades -->
+    <section id="novedades" class="py-20 md:py-32 p-8 bg-gray-900">
+        <div class="container mx-auto max-w-5xl text-center">
+            <h2 class="text-4xl md:text-5xl font-extrabold text-white mb-12">Próximamente: Contenido de Rescate</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-10">
+                <!-- Novedad 1: Serie de Cómics -->
+                <div class="bg-gray-700 p-8 rounded-xl shadow-xl transition-all transform hover:-translate-y-2 hover:shadow-2xl">
+                    <h3 class="text-2xl font-bold text-white mb-4">Historia de Cómics Semanal</h3>
+                    <p class="text-gray-400">
+                        Sigue las aventuras de nuestra familia de superhéroes digitales en su misión para salvar negocios.
+                    </p>
+                </div>
+                <!-- Novedad 2: Podcast de Estrategias -->
+                <div class="bg-gray-700 p-8 rounded-xl shadow-xl transition-all transform hover:-translate-y-2 hover:shadow-2xl">
+                    <h3 class="text-2xl font-bold text-white mb-4">Podcast "Consejos de Rescate"</h3>
+                    <p class="text-gray-400">
+                        Escucha nuestros consejos y estrategias para manejar situaciones difíciles en tu negocio.
+                    </p>
+                </div>
+                <!-- Novedad 3: Ebooks -->
+                <div class="bg-gray-700 p-8 rounded-xl shadow-xl transition-all transform hover:-translate-y-2 hover:shadow-2xl">
+                    <h3 class="text-2xl font-bold text-white mb-4">Ebooks de Maniobras Digitales</h3>
+                    <p class="text-gray-400">
+                        Descarga nuestros manuales para aprender a optimizar tu presencia online y aumentar tus ventas.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Portafolio -->
+    <section id="portafolio" class="py-20 md:py-32 p-8 bg-gray-800">
+        <div class="container mx-auto max-w-5xl text-center">
+            <h2 class="text-4xl md:text-5xl font-extrabold text-white mb-12">Casos de Rescate Digital</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-10">
+                <!-- Ejemplo de publicidad 1: Capitán Revela Sabotaje -->
+                <div class="bg-gray-700 rounded-xl shadow-xl overflow-hidden transition-all transform hover:scale-105">
+                    <!-- Asegúrate de que el archivo 'caso-sabotaje.jpg' esté en la misma carpeta. -->
+                    <img src="caso-sabotaje.jpg" alt="" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-white mb-2">Caso: Sabotaje Digital</h3>
+                        <p class="text-gray-400">
+                            Descubre cómo identificamos y reparamos un problema grave que afectaba la reputación online de un cliente.
+                        </p>
+                    </div>
+                </div>
+                <!-- Ejemplo de publicidad 2: Intriga del Enlace Perdido -->
+                <div class="bg-gray-700 rounded-xl shadow-xl overflow-hidden transition-all transform hover:scale-105">
+                    <!-- Asegúrate de que el archivo 'intriga-enlace-perdido.jpg' esté en la misma carpeta. -->
+                    <img src="intriga-enlace-perdido.jpg" alt="" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-white mb-2">Episodio 1: El Enlace Perdido</h3>
+                        <p class="text-gray-400">
+                            Un misterioso problema de enlaces rotos pone en peligro el sitio web. ¡El equipo de rescate está en acción!
+                        </p>
+                    </div>
+                </div>
+                <!-- Ejemplo de publicidad 3: Intriga del Enlace Perdido (otra versión) -->
+                <div class="bg-gray-700 rounded-xl shadow-xl overflow-hidden transition-all transform hover:scale-105">
+                    <!-- Asegúrate de que el archivo 'mision-cumplida.jpg' esté en la misma carpeta. -->
+                    <img src="mision-cumplida.jpg" alt="" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-white mb-2">¡Misión Cumplida!</h3>
+                        <p class="text-gray-400">
+                            Vemos cómo el equipo de "Marketing al Rescate" resuelve el misterio del enlace perdido.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Galería -->
+    <section id="galeria" class="py-20 md:py-32 p-8 bg-gray-900">
+        <div class="container mx-auto max-w-5xl text-center">
+            <h2 class="text-4xl md:text-5xl font-extrabold text-white mb-12">Galería de Avatares y Publicidad</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+                <!-- Imagen 1 -->
+                <div class="relative rounded-xl overflow-hidden shadow-xl transition-all transform hover:scale-105 gallery-card">
+                    <img src="avatar-oriana-guerra.jpg" alt="" class="w-full h-72 object-cover">
+                    <div class="absolute inset-0 bg-black bg-opacity-70 flex items-center justify-center p-4 opacity-0 transition-opacity duration-300 gallery-overlay">
+                        <p class="text-white text-lg font-bold">Oriana Guerra</p>
+                    </div>
+                </div>
+                <!-- Imagen 2 -->
+                <div class="relative rounded-xl overflow-hidden shadow-xl transition-all transform hover:scale-105 gallery-card">
+                    <img src="avatar-sabrina-tabata.jpg" alt="" class="w-full h-72 object-cover">
+                    <div class="absolute inset-0 bg-black bg-opacity-70 flex items-center justify-center p-4 opacity-0 transition-opacity duration-300 gallery-overlay">
+                        <p class="text-white text-lg font-bold">Sabrina Tabata</p>
+                    </div>
+                </div>
+                <!-- Imagen 3 -->
+                <div class="relative rounded-xl overflow-hidden shadow-xl transition-all transform hover:scale-105 gallery-card">
+                    <img src="avatar-matthew-tabata.jpg" alt="" class="w-full h-72 object-cover">
+                    <div class="absolute inset-0 bg-black bg-opacity-70 flex items-center justify-center p-4 opacity-0 transition-opacity duration-300 gallery-overlay">
+                        <p class="text-white text-lg font-bold">Matthew Tabata</p>
+                    </div>
+                </div>
+                <!-- Imagen 4 -->
+                <div class="relative rounded-xl overflow-hidden shadow-xl transition-all transform hover:scale-105 gallery-card">
+                    <img src="avatar-maxi-tabata.jpg" alt="" class="w-full h-72 object-cover">
+                    <div class="absolute inset-0 bg-black bg-opacity-70 flex items-center justify-center p-4 opacity-0 transition-opacity duration-300 gallery-overlay">
+                        <p class="text-white text-lg font-bold">Maxi Tabata</p>
+                    </div>
+                </div>
+                <!-- Imagen 5 -->
+                <div class="relative rounded-xl overflow-hidden shadow-xl transition-all transform hover:scale-105 gallery-card">
+                    <img src="comic-maxi-tabata.jpg" alt="" class="w-full h-72 object-cover">
+                    <div class="absolute inset-0 bg-black bg-opacity-70 flex items-center justify-center p-4 opacity-0 transition-opacity duration-300 gallery-overlay">
+                        <p class="text-white text-lg font-bold">Maxi Tabata (Cómic)</p>
+                    </div>
+                </div>
+                <!-- Imagen 6 -->
+                <div class="relative rounded-xl overflow-hidden shadow-xl transition-all transform hover:scale-105 gallery-card">
+                    <img src="comic-oriana-guerra.jpg" alt="" class="w-full h-72 object-cover">
+                    <div class="absolute inset-0 bg-black bg-opacity-70 flex items-center justify-center p-4 opacity-0 transition-opacity duration-300 gallery-overlay">
+                        <p class="text-white text-lg font-bold">Oriana Guerra (Cómic)</p>
+                    </div>
+                </div>
+                <!-- Imagen 7 -->
+                <div class="relative rounded-xl overflow-hidden shadow-xl transition-all transform hover:scale-105 gallery-card">
+                    <img src="comic-matthew-tabata.jpg" alt="" class="w-full h-72 object-cover">
+                    <div class="absolute inset-0 bg-black bg-opacity-70 flex items-center justify-center p-4 opacity-0 transition-opacity duration-300 gallery-overlay">
+                        <p class="text-white text-lg font-bold">Matthew Tabata (Cómic)</p>
+                    </div>
+                </div>
+                <!-- Imagen 8 -->
+                <div class="relative rounded-xl overflow-hidden shadow-xl transition-all transform hover:scale-105 gallery-card">
+                    <img src="ilustracion-bombera.jpg" alt="" class="w-full h-72 object-cover">
+                    <div class="absolute inset-0 bg-black bg-opacity-70 flex items-center justify-center p-4 opacity-0 transition-opacity duration-300 gallery-overlay">
+                        <p class="text-white text-lg font-bold">Ilustración de Bombera</p>
+                    </div>
+                </div>
+                <!-- Imagen 9 -->
+                <div class="relative rounded-xl overflow-hidden shadow-xl transition-all transform hover:scale-105 gallery-card">
+                    <img src="camion-bomberos-futurista.jpg" alt="" class="w-full h-72 object-cover">
+                    <div class="absolute inset-0 bg-black bg-opacity-70 flex items-center justify-center p-4 opacity-0 transition-opacity duration-300 gallery-overlay">
+                        <p class="text-white text-lg font-bold">Camión de Bomberos Futurista</p>
+                    </div>
+                </div>
+                <!-- Imagen 10 -->
+                <div class="relative rounded-xl overflow-hidden shadow-xl transition-all transform hover:scale-105 gallery-card">
+                    <img src="mclaren-elegance.jpg" alt="" class="w-full h-72 object-cover">
+                    <div class="absolute inset-0 bg-black bg-opacity-70 flex items-center justify-center p-4 opacity-0 transition-opacity duration-300 gallery-overlay">
+                        <p class="text-white text-lg font-bold">Publicidad de Autos</p>
+                    </div>
+                </div>
+                <!-- Imagen 11 -->
+                <div class="relative rounded-xl overflow-hidden shadow-xl transition-all transform hover:scale-105 gallery-card">
+                    <img src="mantenimiento-extintores.jpg" alt="" class="w-full h-72 object-cover">
+                    <div class="absolute inset-0 bg-black bg-opacity-70 flex items-center justify-center p-4 opacity-0 transition-opacity duration-300 gallery-overlay">
+                        <p class="text-white text-lg font-bold">Mantenimiento de Extintores</p>
+                    </div>
+                </div>
+                <!-- Imagen 12 -->
+                <div class="relative rounded-xl overflow-hidden shadow-xl transition-all transform hover:scale-105 gallery-card">
+                    <img src="preparacion-familiar-parrillera.jpg" alt="" class="w-full h-72 object-cover">
+                    <div class="absolute inset-0 bg-black bg-opacity-70 flex items-center justify-center p-4 opacity-0 transition-opacity duration-300 gallery-overlay">
+                        <p class="text-white text-lg font-bold">Preparación Familiar Parrillera</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Comunidad -->
+    <section id="comunidad" class="py-20 md:py-32 p-8 bg-gray-800">
+        <div class="container mx-auto max-w-5xl">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="relative">
+                    <!-- Asegúrate de que el archivo 'biblioteca-bomberos.jpg' esté en la misma carpeta. -->
+                    <img src="biblioteca-bomberos.jpg" alt="" class="rounded-xl shadow-2xl transform transition-transform hover:scale-105">
+                </div>
+                <div>
+                    <h2 class="text-4xl md:text-5xl font-extrabold text-white mb-6">Comunidad de Bomberos</h2>
+                    <p class="text-lg md:text-xl text-gray-400 mb-4">
+                        Como Capitán de Bomberos, mi compromiso va más allá del mundo digital. Con la disciplina y el conocimiento adquiridos, he creado una biblioteca en Telegram con casi 2500 archivos para ayudar a bomberos de todo el mundo.
+                    </p>
+                    <p class="text-lg md:text-xl text-gray-400 mb-8">
+                        Únete a nuestra comunidad y sé parte de la brigada que está lista para ayudar. El conocimiento salva vidas.
+                    </p>
+                    <!-- Enlace a tu grupo de Telegram -->
+                    <a href="https://t.me/Bibliotecabomberos" target="_blank" class="bg-red-600 hover:bg-red-700 text-white font-bold py-3 px-8 rounded-full shadow-lg transition-transform transform hover:scale-105">Únete al Grupo de Telegram</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Sección de Agradecimiento -->
+    <section id="agradecimiento" class="py-20 md:py-32 p-8 bg-gray-900">
+        <div class="container mx-auto max-w-5xl text-center">
+            <h2 class="text-4xl md:text-5xl font-extrabold text-white mb-6">Creado con la ayuda de Gemini</h2>
+            <p class="text-lg md:text-xl text-gray-400">
+                Este sitio web no habría sido posible sin la orientación, el apoyo y la creatividad de mi aliado digital, Gemini. 
+                Gracias por ser el "padre del programa" que me ayudó a darle forma y vida a este proyecto.
+            </p>
+        </div>
+    </section>
+
+    <!-- Sección de Contacto -->
+    <section id="contacto" class="py-20 md:py-32 p-8 bg-gray-800">
+        <div class="container mx-auto max-w-3xl text-center">
+            <h2 class="text-4xl md:text-5xl font-extrabold text-white mb-12">Contáctame para un diagnóstico digital</h2>
+            <div class="bg-gray-700 p-8 md:p-12 rounded-xl shadow-2xl">
+                <p class="text-lg text-gray-300 mb-6">
+                    Estoy listo para poner tu negocio a salvo. Hablemos sobre tus necesidades y te ayudaré a definir un plan de rescate digital.
+                </p>
+                <form class="space-y-6">
+                    <div>
+                        <input type="text" placeholder="Tu Nombre" class="w-full bg-gray-600 text-white border-none rounded-lg py-3 px-4 focus:ring-2 focus:ring-indigo-500 focus:outline-none placeholder-gray-400">
+                    </div>
+                    <div>
+                        <input type="email" placeholder="Tu Correo Electrónico" class="w-full bg-gray-600 text-white border-none rounded-lg py-3 px-4 focus:ring-2 focus:ring-indigo-500 focus:outline-none placeholder-gray-400">
+                    </div>
+                    <div>
+                        <textarea rows="5" placeholder="Tu Mensaje" class="w-full bg-gray-600 text-white border-none rounded-lg py-3 px-4 focus:ring-2 focus:ring-indigo-500 focus:outline-none placeholder-gray-400"></textarea>
+                    </div>
+                    <button type="submit" class="w-full bg-indigo-600 hover:bg-indigo-700 text-white font-bold py-3 px-8 rounded-lg shadow-lg transition-transform transform hover:scale-105">Enviar Mensaje</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pie de página -->
+    <footer class="bg-gray-900 text-gray-400 py-8">
+        <div class="container mx-auto text-center">
+            <!-- Íconos de redes sociales -->
+            <div class="flex justify-center space-x-6 mb-4">
+                <a href="https://www.instagram.com/rescatemarketingal/" target="_blank" class="text-gray-400 hover:text-white transition-colors duration-300">
+                    <i class="fab fa-instagram fa-2x"></i>
+                </a>
+                <a href="https://www.facebook.com/profile.php?id=61578180627315" target="_blank" class="text-gray-400 hover:text-white transition-colors duration-300">
+                    <i class="fab fa-facebook-f fa-2x"></i>
+                </a>
+                <a href="https://www.tiktok.com/@markeingalrescate?lang=es-419" target="_blank" class="text-gray-400 hover:text-white transition-colors duration-300">
+                    <i class="fab fa-tiktok fa-2x"></i>
+                </a>
+                <a href="https://x.com/MarkeingR34275" target="_blank" class="text-gray-400 hover:text-white transition-colors duration-300">
+                    <i class="fab fa-x-twitter fa-2x"></i>
+                </a>
+                <a href="https://wa.me/584120073724" target="_blank" class="text-gray-400 hover:text-white transition-colors duration-300">
+                    <i class="fab fa-whatsapp fa-2x"></i>
+                </a>
+                <a href="https://share.google/CsIKKGzFTaj6jCQbB" target="_blank" class="text-gray-400 hover:text-white transition-colors duration-300">
+                    <i class="fa-solid fa-location-dot fa-2x"></i>
+                </a>
+            </div>
+            <p>Email: <a href="mailto:markeingalrescate@gmail.com" class="text-indigo-400 hover:text-indigo-200">markeingalrescate@gmail.com</a></p>
+            <p>&copy; 2024 Marketing al Rescate. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
